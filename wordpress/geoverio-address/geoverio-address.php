@@ -2,7 +2,9 @@
 /**
  * Plugin Name: GeoVerio Address Preview
  * Description: Staff-only US address lookup under Tools and a WooCommerce order shortcut.
- * Version: 0.1.0
+ * Version: 0.1.1
+ * License: GPL v2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Requires PHP: 8.1
  */
 defined('ABSPATH') || exit;

@@ -1,5 +1,9 @@
 # GeoVerio platform examples
 
+## Licensing
+
+The [MIT license](LICENSE) covers these examples except the WordPress plugin in `wordpress/geoverio-address/` and its packaged copy in `geoverio-address.zip`. The plugin, including its WooCommerce shortcut, is distributed under [GNU GPL version 2 or later](wordpress/geoverio-address/LICENSE).
+
 Developer previews for US Address Autocomplete. Each integration sends a manually submitted search to the same [endpoint](https://www.geoverio.com/docs/address-autocomplete?utm_source=platform-kit&utm_campaign=quickstart) and displays up to five labels. No order edits, tax calculations or automatic checkout changes. No marketplace publication or certification.
 
 ## Before testing
